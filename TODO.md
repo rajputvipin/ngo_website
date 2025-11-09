@@ -1,0 +1,5 @@
+- [x] Update the Our Members section in index.html to display members in a responsive grid using Bootstrap cards
+- [x] Include key members: Meena G (Founder), Anand Vishwakarma (President), Bheem Yadav (CO-president), Amardeep (Social Marketing Manager), Ankit Pandey (Raktabhiyan Head), Paras Jain (Raktabhiyan Head)
+- [x] Each member card should have image, name, and role
+- [x] Ensure the layout is responsive (e.g., 3 per row on large screens, stack on small)
+- [ ] Test the changes by launching the browser to verify the UI looks good
